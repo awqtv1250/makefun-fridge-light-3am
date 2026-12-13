@@ -1,4 +1,5 @@
-import { mkdirSync, writeFileSync } from 'fs';
-const line = "3 a.m., again: you're eating your sister's labelled tiramisu 'just to check it's still good,' and at breakfast you'll blame the innocent dog.";
+import { mkdirSync, writeFileSync } from 'node:fs';
+// The light names the leftover, the excuse, and the breakfast scapegoat.
+const entryText = "It's 3 a.m. and you're finishing your brother's labelled lasagne 'so it won't spoil'; at breakfast, blame Dad, who never touched it.";
 mkdirSync('/output', { recursive: true });
-writeFileSync('/output/entry.txt', line);
+writeFileSync('/output/entry.txt', entryText, 'utf8');
